@@ -1,0 +1,12 @@
+{
+  "name": "cs214-imaging-algorithms",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CS 214 — a university-style algorithms and data structures course taught through MRI and radiology, as a static GitHub Pages site.",
+  "scripts": {
+    "dev": "bun run tools/serve.js",
+    "validate": "bun run tools/validate-content.js",
+    "code": "bun run tools/build-code-files.js"
+  }
+}

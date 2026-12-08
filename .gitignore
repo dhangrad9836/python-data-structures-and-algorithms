@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local editing
+.vscode/
+.idea/
+.DS_Store
+
+# Deployment staging
+_site/
+
+# Freebuff desktop marker
+.freebuff/
